@@ -3,7 +3,7 @@
 <img src="app/src/res_breezy/mipmap-xxxhdpi/ic_launcher_round.webp" alt="Logo" />
 </div>
 
-<h1 align="center">Breezy Weather</h1>
+<h1 align="center">MetroSky</h1>
 
 <br />
 
@@ -36,7 +36,7 @@
 </div>
 
 
-<h4 align="center">Breezy Weather is a feature-rich free and open source Material 3 Expressive weather app with well-thought-out visualizations, supporting forecast, observations, nowcasting, air quality, pollen, alerts, from more than 50 weather sources.</h4>
+<h4 align="center">MetroSky is a feature-rich free and open source Material 3 Expressive (inspired my Modern UI/Metro Design) weather app with well-thought-out visualizations, supporting forecast, observations, nowcasting, air quality, pollen, alerts, from more than 50 weather sources.</h4>
 
 <div align="center">
 
